@@ -1,0 +1,2828 @@
+{
+  "seed": 20261221,
+  "count": 10,
+  "profile": "Anza platform-tools v1.57 / sbpfv3-solana-solana",
+  "lab": false,
+  "node": [
+    "v24.24.0"
+  ],
+  "litesvm": "1.6.4",
+  "vectorHash": "94a99b619e89f6247e51cce2c6720d1e172d48f7ab5b94e52ca81b54c5496c4d",
+  "runnerHash": "7e8505bec4e5265fed82387fa2e04a9d615d7dd1345a796caf7fc2b6cf3061e4",
+  "originalRunnerHash": "3ac99bf7520b9cc529b5982219245fef5cf943cd56046a93546969b7a109d04d",
+  "build": "d51007b7f3ab376148552342f846ce86652b6e7b2e9c79c57b5a7b841c4bd9b5",
+  "operations": [
+    {
+      "name": "sum",
+      "group": "Arithmetic",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 57,
+            "p50": 57,
+            "p95": 57,
+            "max": 57
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2448
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41,
+            "p50": 41,
+            "p95": 41,
+            "max": 41
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 568
+        }
+      }
+    },
+    {
+      "name": "multiply",
+      "group": "Arithmetic",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 60,
+            "p50": 60,
+            "p95": 60,
+            "max": 60
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2480
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41,
+            "p50": 41,
+            "p95": 41,
+            "max": 41
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 568
+        }
+      }
+    },
+    {
+      "name": "divide",
+      "group": "Arithmetic",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 58,
+            "p50": 58,
+            "p95": 58,
+            "max": 58
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2456
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 43,
+            "p50": 43,
+            "p95": 43,
+            "max": 43
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 584
+        }
+      }
+    },
+    {
+      "name": "remainder",
+      "group": "Arithmetic",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 58,
+            "p50": 58,
+            "p95": 58,
+            "max": 58
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2488
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 43,
+            "p50": 43,
+            "p95": 43,
+            "max": 43
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 584
+        }
+      }
+    },
+    {
+      "name": "distance",
+      "group": "Arithmetic",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 38,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 568
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 59.4,
+            "p50": 59,
+            "p95": 60,
+            "max": 60
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2672
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 43.2,
+            "p50": 44,
+            "p95": 44,
+            "max": 44
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "ceil_div",
+      "group": "Arithmetic",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 63,
+            "p50": 63,
+            "p95": 63,
+            "max": 63
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2664
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "and_mask",
+      "group": "Bits",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 59,
+            "p50": 59,
+            "p95": 59,
+            "max": 59
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 33.7857,
+            "p50": 45,
+            "p95": 56,
+            "max": 56
+          },
+          "bytes": 2384
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41,
+            "p50": 41,
+            "p95": 41,
+            "max": 41
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 568
+        }
+      }
+    },
+    {
+      "name": "or_mask",
+      "group": "Bits",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 59,
+            "p50": 59,
+            "p95": 59,
+            "max": 59
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 33.7857,
+            "p50": 45,
+            "p95": 56,
+            "max": 56
+          },
+          "bytes": 2384
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41,
+            "p50": 41,
+            "p95": 41,
+            "max": 41
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 568
+        }
+      }
+    },
+    {
+      "name": "toggle",
+      "group": "Bits",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 59,
+            "p50": 59,
+            "p95": 59,
+            "max": 59
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 33.7857,
+            "p50": 45,
+            "p95": 56,
+            "max": 56
+          },
+          "bytes": 2384
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41,
+            "p50": 41,
+            "p95": 41,
+            "max": 41
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 568
+        }
+      }
+    },
+    {
+      "name": "select_bits",
+      "group": "Bits",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 41,
+            "p50": 41,
+            "p95": 41,
+            "max": 41
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 560
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 67,
+            "p50": 67,
+            "p95": 67,
+            "max": 67
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2448
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 44,
+            "p50": 44,
+            "p95": 44,
+            "max": 44
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 592
+        }
+      }
+    },
+    {
+      "name": "update_mask",
+      "group": "Bits",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 60,
+            "p50": 60,
+            "p95": 60,
+            "max": 60
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2392
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 44,
+            "p50": 44,
+            "p95": 44,
+            "max": 44
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 592
+        }
+      }
+    },
+    {
+      "name": "low12",
+      "group": "Bits",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 59,
+            "p50": 59,
+            "p95": 59,
+            "max": 59
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 33.7857,
+            "p50": 45,
+            "p95": 56,
+            "max": 56
+          },
+          "bytes": 2384
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.6429,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 560
+        }
+      }
+    },
+    {
+      "name": "minimum",
+      "group": "Ordering",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 552
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 58,
+            "p50": 58,
+            "p95": 58,
+            "max": 58
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 33.7857,
+            "p50": 45,
+            "p95": 56,
+            "max": 56
+          },
+          "bytes": 2456
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41.7,
+            "p50": 42,
+            "p95": 42,
+            "max": 42
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 576
+        }
+      }
+    },
+    {
+      "name": "maximum",
+      "group": "Ordering",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 552
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 58,
+            "p50": 58,
+            "p95": 58,
+            "max": 58
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 33.7857,
+            "p50": 45,
+            "p95": 56,
+            "max": 56
+          },
+          "bytes": 2456
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41.6,
+            "p50": 42,
+            "p95": 42,
+            "max": 42
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 576
+        }
+      }
+    },
+    {
+      "name": "cap_sum",
+      "group": "Ordering",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 576
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 60,
+            "p50": 60,
+            "p95": 60,
+            "max": 60
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2656
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 44,
+            "p50": 44,
+            "p95": 44,
+            "max": 44
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 592
+        }
+      }
+    },
+    {
+      "name": "floor_sub",
+      "group": "Ordering",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 38,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 568
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 56.8,
+            "p50": 56,
+            "p95": 60,
+            "max": 60
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2560
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45.8,
+            "p50": 45,
+            "p95": 47,
+            "max": 47
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.6429,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 616
+        }
+      }
+    },
+    {
+      "name": "above_limit",
+      "group": "Ordering",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 584
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 60.9,
+            "p50": 61,
+            "p95": 61,
+            "max": 61
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2560
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 44.1,
+            "p50": 44,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "equal",
+      "group": "Ordering",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 38,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 568
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 56.3,
+            "p50": 56,
+            "p95": 57,
+            "max": 57
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2448
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 42.7,
+            "p50": 43,
+            "p95": 43,
+            "max": 43
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 584
+        }
+      }
+    },
+    {
+      "name": "amm_out",
+      "group": "Trading",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 68,
+            "p50": 68,
+            "p95": 68,
+            "max": 68
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2704
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 48,
+            "p50": 48,
+            "p95": 48,
+            "max": 48
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 624
+        }
+      }
+    },
+    {
+      "name": "fee_floor",
+      "group": "Trading",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 38,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 536
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 62,
+            "p50": 62,
+            "p95": 62,
+            "max": 62
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2544
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 44,
+            "p50": 44,
+            "p95": 44,
+            "max": 44
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 592
+        }
+      }
+    },
+    {
+      "name": "fee_ceil",
+      "group": "Trading",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 64,
+            "p50": 64,
+            "p95": 64,
+            "max": 64
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2640
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "after_fee",
+      "group": "Trading",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 45,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 608
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 66,
+            "p50": 66,
+            "p95": 66,
+            "max": 66
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2664
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "impact_bps",
+      "group": "Trading",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 68,
+            "p50": 68,
+            "p95": 68,
+            "max": 68
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2704
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 47,
+            "p50": 47,
+            "p95": 47,
+            "max": 47
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 616
+        }
+      }
+    },
+    {
+      "name": "gross_up",
+      "group": "Trading",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 552
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 69,
+            "p50": 69,
+            "p95": 69,
+            "max": 69
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2800
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 49,
+            "p50": 49,
+            "p95": 49,
+            "max": 49
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 632
+        }
+      }
+    },
+    {
+      "name": "share_floor",
+      "group": "Allocation",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 38,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 536
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 65,
+            "p50": 65,
+            "p95": 65,
+            "max": 65
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2600
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 47,
+            "p50": 47,
+            "p95": 47,
+            "max": 47
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 616
+        }
+      }
+    },
+    {
+      "name": "share_ceil",
+      "group": "Allocation",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 552
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 71,
+            "p50": 71,
+            "p95": 71,
+            "max": 71
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2816
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 50,
+            "p50": 50,
+            "p95": 50,
+            "max": 50
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 640
+        }
+      }
+    },
+    {
+      "name": "vesting",
+      "group": "Allocation",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37.4,
+            "p50": 37,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 568
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 59,
+            "p50": 57,
+            "p95": 67,
+            "max": 67
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2696
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 43.4,
+            "p50": 42,
+            "p95": 49,
+            "max": 49
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 640
+        }
+      }
+    },
+    {
+      "name": "residual",
+      "group": "Allocation",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 67.1,
+            "p50": 68,
+            "p95": 68,
+            "max": 68
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2712
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 43,
+            "p50": 43,
+            "p95": 43,
+            "max": 43
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 584
+        }
+      }
+    },
+    {
+      "name": "credit",
+      "group": "Allocation",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 57,
+            "p50": 57,
+            "p95": 57,
+            "max": 57
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2448
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.6429,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 560
+        }
+      }
+    },
+    {
+      "name": "interest",
+      "group": "Allocation",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 65.8,
+            "p50": 67,
+            "p95": 67,
+            "max": 67
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2664
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.4286,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "mean3",
+      "group": "Statistics",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 61,
+            "p50": 61,
+            "p95": 61,
+            "max": 61
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2608
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "weighted_mean",
+      "group": "Statistics",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 42,
+            "p50": 42,
+            "p95": 42,
+            "max": 42
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 568
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 82.8,
+            "p50": 84,
+            "p95": 84,
+            "max": 84
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.7143,
+            "p50": 45,
+            "p95": 53,
+            "max": 53
+          },
+          "bytes": 3000
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 51,
+            "p50": 51,
+            "p95": 51,
+            "max": 51
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 648
+        }
+      }
+    },
+    {
+      "name": "norm2",
+      "group": "Statistics",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 41,
+            "p50": 41,
+            "p95": 41,
+            "max": 41
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 560
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 84,
+            "p50": 84,
+            "p95": 84,
+            "max": 84
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 3008
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 46,
+            "p50": 46,
+            "p95": 46,
+            "max": 46
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 608
+        }
+      }
+    },
+    {
+      "name": "moving_average",
+      "group": "Statistics",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 62.8,
+            "p50": 64,
+            "p95": 64,
+            "max": 64
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2640
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 42,
+            "p50": 42,
+            "p95": 42,
+            "max": 42
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.6429,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 576
+        }
+      }
+    },
+    {
+      "name": "midpoint",
+      "group": "Statistics",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 38,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 536
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 58,
+            "p50": 58,
+            "p95": 58,
+            "max": 58
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2504
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 42,
+            "p50": 42,
+            "p95": 42,
+            "max": 42
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 576
+        }
+      }
+    },
+    {
+      "name": "squared_difference",
+      "group": "Statistics",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 49,
+            "p50": 49,
+            "p95": 49,
+            "max": 49
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 640
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 86,
+            "p50": 86,
+            "p95": 86,
+            "max": 86
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 3120
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 47,
+            "p50": 47,
+            "p95": 47,
+            "max": 47
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 616
+        }
+      }
+    },
+    {
+      "name": "utilization",
+      "group": "Risk",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 69,
+            "p50": 69,
+            "p95": 69,
+            "max": 69
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2712
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 48,
+            "p50": 48,
+            "p95": 48,
+            "max": 48
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 624
+        }
+      }
+    },
+    {
+      "name": "healthy",
+      "group": "Risk",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 584
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 70.5,
+            "p50": 70,
+            "p95": 71,
+            "max": 71
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2736
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45.5,
+            "p50": 45,
+            "p95": 46,
+            "max": 46
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 608
+        }
+      }
+    },
+    {
+      "name": "shortfall",
+      "group": "Risk",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 584
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 67.3,
+            "p50": 68,
+            "p95": 68,
+            "max": 68
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.7143,
+            "p50": 45,
+            "p95": 53,
+            "max": 53
+          },
+          "bytes": 2784
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 48.8,
+            "p50": 49,
+            "p95": 49,
+            "max": 49
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 632
+        }
+      }
+    },
+    {
+      "name": "haircut",
+      "group": "Risk",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 552
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 66,
+            "p50": 66,
+            "p95": 66,
+            "max": 66
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2664
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 46,
+            "p50": 46,
+            "p95": 46,
+            "max": 46
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 608
+        }
+      }
+    },
+    {
+      "name": "coverage_bps",
+      "group": "Risk",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 38,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 536
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 62.8,
+            "p50": 64,
+            "p95": 64,
+            "max": 64
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2592
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.6429,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "escrow",
+      "group": "Risk",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37.6,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 560
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 59.6,
+            "p50": 60,
+            "p95": 60,
+            "max": 60
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 33.7857,
+            "p50": 45,
+            "p95": 56,
+            "max": 56
+          },
+          "bytes": 2472
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41.4,
+            "p50": 41,
+            "p95": 42,
+            "max": 42
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.6429,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 576
+        }
+      }
+    },
+    {
+      "name": "priority_fee",
+      "group": "Runtime math",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 64,
+            "p50": 64,
+            "p95": 64,
+            "max": 64
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2640
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 45,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "cu_headroom",
+      "group": "Runtime math",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 38,
+            "p50": 38,
+            "p95": 38,
+            "max": 38
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 568
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 57.2,
+            "p50": 56,
+            "p95": 60,
+            "max": 60
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2560
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 47.2,
+            "p50": 48,
+            "p95": 48,
+            "max": 48
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.9286,
+            "p50": 27,
+            "p95": 38,
+            "max": 38
+          },
+          "bytes": 624
+        }
+      }
+    },
+    {
+      "name": "fits_budget",
+      "group": "Runtime math",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 40,
+            "p50": 40,
+            "p95": 40,
+            "max": 40
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 584
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 60.1,
+            "p50": 60,
+            "p95": 61,
+            "max": 61
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2560
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 44.9,
+            "p50": 45,
+            "p95": 45,
+            "max": 45
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 23.0714,
+            "p50": 27,
+            "p95": 39,
+            "max": 39
+          },
+          "bytes": 600
+        }
+      }
+    },
+    {
+      "name": "epoch_index",
+      "group": "Runtime math",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 58,
+            "p50": 58,
+            "p95": 58,
+            "max": 58
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2456
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 42,
+            "p50": 42,
+            "p95": 42,
+            "max": 42
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.4286,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 576
+        }
+      }
+    },
+    {
+      "name": "slot_in_epoch",
+      "group": "Runtime math",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 37,
+            "p50": 37,
+            "p95": 37,
+            "max": 37
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.0714,
+            "p50": 29,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 528
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 58,
+            "p50": 58,
+            "p95": 58,
+            "max": 58
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2488
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 42,
+            "p50": 42,
+            "p95": 42,
+            "max": 42
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.4286,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 576
+        }
+      }
+    },
+    {
+      "name": "padded_bytes",
+      "group": "Runtime math",
+      "metrics": {
+        "root": {
+          "accepted": {
+            "n": 10,
+            "mean": 39,
+            "p50": 39,
+            "p95": 39,
+            "max": 39
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 21.5714,
+            "p50": 28,
+            "p95": 35,
+            "max": 35
+          },
+          "bytes": 544
+        },
+        "rt": {
+          "accepted": {
+            "n": 10,
+            "mean": 64,
+            "p50": 64,
+            "p95": 64,
+            "max": 64
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 32.1429,
+            "p50": 44,
+            "p95": 52,
+            "max": 52
+          },
+          "bytes": 2640
+        },
+        "rs": {
+          "accepted": {
+            "n": 10,
+            "mean": 41,
+            "p50": 41,
+            "p95": 41,
+            "max": 41
+          },
+          "rejected": {
+            "n": 14,
+            "mean": 22.6429,
+            "p50": 27,
+            "p95": 37,
+            "max": 37
+          },
+          "bytes": 568
+        }
+      }
+    }
+  ],
+  "wallSeconds": 5.55,
+  "timeScope": "sum of fresh child runner durations, excluding recovered blocks and job overhead",
+  "recoveredOperations": [],
+  "site": "Modal",
+  "summary": {
+    "root": {
+      "accepted": {
+        "n": 480,
+        "mean": 38.8125,
+        "p50": 39,
+        "p95": 42,
+        "max": 49
+      },
+      "rejected": {
+        "n": 672,
+        "mean": 21.686,
+        "p50": 29,
+        "p95": 35,
+        "max": 35
+      },
+      "elfBytes": {
+        "n": 48,
+        "mean": 551.5,
+        "p50": 544,
+        "p95": 584,
+        "max": 640
+      }
+    },
+    "rt": {
+      "accepted": {
+        "n": 480,
+        "mean": 63.3625,
+        "p50": 61,
+        "p95": 84,
+        "max": 86
+      },
+      "rejected": {
+        "n": 672,
+        "mean": 32.4062,
+        "p50": 45,
+        "p95": 52,
+        "max": 56
+      },
+      "elfBytes": {
+        "n": 48,
+        "mean": 2602.0,
+        "p50": 2592,
+        "p95": 3000,
+        "max": 3120
+      }
+    },
+    "rs": {
+      "accepted": {
+        "n": 480,
+        "mean": 44.2354,
+        "p50": 44,
+        "p95": 49,
+        "max": 51
+      },
+      "rejected": {
+        "n": 672,
+        "mean": 22.8943,
+        "p50": 27,
+        "p95": 38,
+        "max": 39
+      },
+      "elfBytes": {
+        "n": 48,
+        "mean": 596.1667,
+        "p50": 600,
+        "p95": 640,
+        "max": 648
+      }
+    }
+  },
+  "csvSha256": "b90f152669ec80e8f1fb1c47a990dd9805163dff3031fb6ee147705751cd86ec"
+}

@@ -1,0 +1,12 @@
+program calc
+input x:u64 y:u64 z:u64 v:u64
+account state signer mut owned result:u64
+require x > 0
+require x <= 10000
+require y > 0
+require y <= 10000
+require z > 0
+require z <= 10000
+require v <= 10000
+state.result = x/y
+accept

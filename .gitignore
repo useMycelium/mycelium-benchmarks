@@ -1,0 +1,15 @@
+.DS_Store
+.env*
+*.so
+*.zip
+*.csv
+*.gz
+__pycache__/
+.cache/
+.venv/
+node_modules/
+cache/
+runs/
+/release/
+/benchmarks/solana/results.json
+/benchmarks/solana/Mycelium-SolanaBench.html

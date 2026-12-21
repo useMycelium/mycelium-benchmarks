@@ -1,0 +1,27 @@
+#![dialect(Rust)]
+use sol::*;
+#[entrypoint]
+fn entrypoint(p: u64) -> u64 {
+    if load_u64(p + 0) != 1 { return 1; }
+    if load_u8(p + 9) != 1 { return 1; }
+    if load_u8(p + 10) != 1 { return 1; }
+    if load_u64(p + 88) != 8 { return 1; }
+    if load_u64(p + 10352) != 32 { return 1; }
+    if load_u64(p + 48) != load_u64(p + 10392) { return 1; }
+    if load_u64(p + 56) != load_u64(p + 10400) { return 1; }
+    if load_u64(p + 64) != load_u64(p + 10408) { return 1; }
+    if load_u64(p + 72) != load_u64(p + 10416) { return 1; }
+    let x = load_u64(p + 10360);
+    let y = load_u64(p + 10368);
+    let z = load_u64(p + 10376);
+    let v = load_u64(p + 10384);
+    if x == 0 { return 2; }
+    if x > 10000 { return 2; }
+    if y == 0 { return 2; }
+    if y > 10000 { return 2; }
+    if z == 0 { return 2; }
+    if z > 10000 { return 2; }
+    if v > 10000 { return 2; }
+    store_u64(p + 96, v^((v^x)&y));
+    0
+}
