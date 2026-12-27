@@ -1,0 +1,169 @@
+{
+  "source_sha256": "c3780f72d4a46123f5312945e5ffbed496e7c8d9f66f24dc0922ccd37efaf2cd",
+  "manifest": "940160efccea3dc36a32a444ebec71b7db6c008dadcc5317df79db8aef77d5fe",
+  "100000": [
+    {
+      "input": "f3686de4d8ffa96f1059d75d95f29ef73d9498a0fc0499d0749079b88b65e5f3",
+      "expected": {
+        "pairs": 40000,
+        "digest": "845341772c5e554781a10c307821105d9b0d2cdd55255462f420145396029c09",
+        "over": 0,
+        "rejected": 32,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "def5641479975935d205f9804d071146795eb5d5c74339da401d69bdfbc76627",
+      "expected": {
+        "pairs": 40000,
+        "digest": "13648db151e594f427a0804b28da9cf5aa5ea435e922f3dc9e4f2de3d6e8e828",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "e5fa1eefdb2a978a077fdb2f917abb3931a1df60207b8a5a8b80201f540ecf4a",
+      "expected": {
+        "pairs": 20000,
+        "digest": "2df755954b1caea1e8305b670935984312de6762930e7515c3a6bd355cbef144",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    }
+  ],
+  "rounding": {
+    "pairs": 512,
+    "digest": "4a25b5ea1f2105780192ccc3a3b6cbaf39897d020efb344eb466b6bb4cddf083",
+    "over": 0,
+    "rejected": 32,
+    "differences": 120,
+    "first": [
+      "crust",
+      0,
+      1,
+      2
+    ]
+  },
+  "node_litesvm": "1.6.4",
+  "rust_litesvm": "0.18.4",
+  "rounds": [
+    {
+      "round": 1,
+      "pairs": 100000,
+      "engine": "js",
+      "replay_s": 59.180072417999995,
+      "wall_s": 66.10152911899999,
+      "peak_rss_mib": 917.0390625,
+      "cpu_s": 71.26,
+      "pairs_per_s": 1689.757986331635
+    },
+    {
+      "round": 1,
+      "pairs": 100000,
+      "engine": "template",
+      "replay_s": 35.653744257,
+      "wall_s": 41.634306287,
+      "peak_rss_mib": 913.1171875,
+      "cpu_s": 44.18,
+      "pairs_per_s": 2804.7545099100416
+    },
+    {
+      "round": 1,
+      "pairs": 100000,
+      "engine": "rust",
+      "replay_s": 4.0012188470000005,
+      "wall_s": 4.038021034999986,
+      "peak_rss_mib": 74.55859375,
+      "cpu_s": 3.9699999999999998,
+      "pairs_per_s": 24992.38452677417
+    },
+    {
+      "round": 2,
+      "pairs": 100000,
+      "engine": "template",
+      "replay_s": 34.966980884,
+      "wall_s": 40.60574247899997,
+      "peak_rss_mib": 913.36328125,
+      "cpu_s": 43.370000000000005,
+      "pairs_per_s": 2859.8408404700863
+    },
+    {
+      "round": 2,
+      "pairs": 100000,
+      "engine": "rust",
+      "replay_s": 4.088663777,
+      "wall_s": 4.126426451000015,
+      "peak_rss_mib": 74.55859375,
+      "cpu_s": 4.0600000000000005,
+      "pairs_per_s": 24457.868255768786
+    },
+    {
+      "round": 2,
+      "pairs": 100000,
+      "engine": "js",
+      "replay_s": 58.706698729,
+      "wall_s": 63.906269115000015,
+      "peak_rss_mib": 916.6875,
+      "cpu_s": 67.6,
+      "pairs_per_s": 1703.3831260316106
+    },
+    {
+      "round": 3,
+      "pairs": 100000,
+      "engine": "rust",
+      "replay_s": 3.789513367,
+      "wall_s": 3.8228751620000025,
+      "peak_rss_mib": 74.55859375,
+      "cpu_s": 3.76,
+      "pairs_per_s": 26388.612551369843
+    },
+    {
+      "round": 3,
+      "pairs": 100000,
+      "engine": "js",
+      "replay_s": 57.398959428,
+      "wall_s": 63.428548681999985,
+      "peak_rss_mib": 916.09375,
+      "cpu_s": 67.2,
+      "pairs_per_s": 1742.1918619524422
+    },
+    {
+      "round": 3,
+      "pairs": 100000,
+      "engine": "template",
+      "replay_s": 33.719196628000006,
+      "wall_s": 38.97756324499994,
+      "peak_rss_mib": 912.74609375,
+      "cpu_s": 41.83,
+      "pairs_per_s": 2965.6697074734348
+    }
+  ],
+  "summaries": [
+    {
+      "engine": "js",
+      "pairs": 100000,
+      "median_s": 58.706698729,
+      "median_wall_s": 63.906269115000015,
+      "max_rss_mib": 917.0390625
+    },
+    {
+      "engine": "template",
+      "pairs": 100000,
+      "median_s": 34.966980884,
+      "median_wall_s": 40.60574247899997,
+      "max_rss_mib": 913.36328125
+    },
+    {
+      "engine": "rust",
+      "pairs": 100000,
+      "median_s": 4.0012188470000005,
+      "median_wall_s": 4.038021034999986,
+      "max_rss_mib": 74.55859375
+    }
+  ]
+}
