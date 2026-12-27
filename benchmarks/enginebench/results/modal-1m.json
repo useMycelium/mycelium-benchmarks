@@ -1,0 +1,351 @@
+{
+  "source_sha256": "2269bc1c2baea43f6cff2a42211117abf39ebae43970720c860bedab0a240ced",
+  "manifest": "940160efccea3dc36a32a444ebec71b7db6c008dadcc5317df79db8aef77d5fe",
+  "1000000": [
+    {
+      "input": "f3686de4d8ffa96f1059d75d95f29ef73d9498a0fc0499d0749079b88b65e5f3",
+      "expected": {
+        "pairs": 40000,
+        "digest": "845341772c5e554781a10c307821105d9b0d2cdd55255462f420145396029c09",
+        "over": 0,
+        "rejected": 32,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "def5641479975935d205f9804d071146795eb5d5c74339da401d69bdfbc76627",
+      "expected": {
+        "pairs": 40000,
+        "digest": "13648db151e594f427a0804b28da9cf5aa5ea435e922f3dc9e4f2de3d6e8e828",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "7c59034f76d014a3e5f7bd64a8eb7e75fb8fb3eb244cda87595391179f65c78d",
+      "expected": {
+        "pairs": 40000,
+        "digest": "191f70bec902408b2fbcc96f5585490722662352561edda59bd85bc7fdbec195",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "d34d18506181ec618267225740b65feeb04cd2083e9997790925ca7f8ad3a593",
+      "expected": {
+        "pairs": 40000,
+        "digest": "f8664d278e0c2d0badcde93a05fd4c077ab0cbf6b2221a7f5d0d906eecda2f6e",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "2ada18e308c62cd984d3961ddd39e8d91a249f85dde979560c221513c087bb8a",
+      "expected": {
+        "pairs": 40000,
+        "digest": "5eeb3af89826edd4dd1d6995ec82cd696edf21342ebe28648c20601a47b4295f",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "162e0d749c6060d40d76f6399002ba2d41348c5fab98aea820cef7fc1f750ebb",
+      "expected": {
+        "pairs": 40000,
+        "digest": "a243bd2ee2e0d1c92f30c10b29d4c08f8e9779d1fd4a4bac1271564e868404e4",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "b364e2a9498326846562baa598f729cd1bdef4154eb38db9b268c68cb8fdb272",
+      "expected": {
+        "pairs": 40000,
+        "digest": "0d0b725629d2f593428b585536d5b7e4fca9f0e8c2fadedf635e91eb0880ef31",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "06c304afc21a980ab70e5e1181d9f992b8d22f881ec288b14b68512d66668f18",
+      "expected": {
+        "pairs": 40000,
+        "digest": "e5bca1ece8bcc9e3cbf9228a0bb11bfcd9e6a88d5e2962c43f4954f30c9b5c0e",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "7eb98357d887b0857d9f93609b0f68cb81be6d4b71c16adee495fccae3a306dc",
+      "expected": {
+        "pairs": 40000,
+        "digest": "455f12cf05a0aa19ed8d94bee308a0c296d5bc603a00d2c1776ad442b89e2b2f",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "d9c5ae0a12477346875162dd41ea7e827b1b0445648aaa51fc925909d84f0520",
+      "expected": {
+        "pairs": 40000,
+        "digest": "ba4b2617691a03f4ec12a5fd4c0495a189152326d1f23da27d5dea06a05935a6",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "c239acacd3b936f4190657c105d68d879e8da0f0ddfcdfb7b10bbbc0184be8fe",
+      "expected": {
+        "pairs": 40000,
+        "digest": "7076d3a5769e6fa0e34dbbbec8bd2d6404ec707720029931839975b11b37a322",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "cae716156315946409b03d61ce473b403b2cfb0ce731c8047054f4f97118089e",
+      "expected": {
+        "pairs": 40000,
+        "digest": "87e80562f1fa74770c8609252769fc3200d4d23906979b8c27c8555692d3ecba",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "0a40c8d15288e64cbf812d76f15be75a035d4610f0a5b75c675341aeaf4ee7f0",
+      "expected": {
+        "pairs": 40000,
+        "digest": "18847c75b1a7e6e2ace3e0492ff7bf39538ef904ed7c790876a8e9ea5d697e4d",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "b9734640e7ebc92b9da459a7991c23bb00583a60e8a03b4fef1c435fc0d16ecb",
+      "expected": {
+        "pairs": 40000,
+        "digest": "4b4e4d8d645c8721c1a08d68dd94f0ddd64385bb771364ab6421f12de911d1ab",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "39136a3f89bb4a11697f92fe0177fe076b18a7bf0ba7252572a0f9ea504f786f",
+      "expected": {
+        "pairs": 40000,
+        "digest": "f59c9d2a677ad1347779e82c974db12d9624bd55d5aff4c42289010b57212381",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "8e814ce47dcbfc57b77948379f853ac8a583aedab4c35a968e4230d61d015284",
+      "expected": {
+        "pairs": 40000,
+        "digest": "419d25039f118a828b11ed8a4e541415e0406f048d8b6120ead898ecc176533a",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "1fc533b42205eebe6026911dca31a342df1ef9c8f9dffb6b563f2248e909b907",
+      "expected": {
+        "pairs": 40000,
+        "digest": "c31289aba146d48abf33d6bb85345928e28cebc86c02b10817935db07341a9b5",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "317052d4962669f429f92eb1849fe0d3ab43c3dcf0bbfd42bf6e2c716f13da66",
+      "expected": {
+        "pairs": 40000,
+        "digest": "6a1a76ce44481dc4cebe780d2875b13af034cd0959bc8d102db00e5606c25fa8",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "361e3a45df166b3c127206640e0c9891315b6a2a0285fc50c55819ae0d46b1a3",
+      "expected": {
+        "pairs": 40000,
+        "digest": "884c70978ad215b104630c3a948b8df9b1555847908cf05838a7e93fe3a8db61",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "c450be04fa9362225a4539ad2d460de66ebfa15cd4894ef405892368849165d5",
+      "expected": {
+        "pairs": 40000,
+        "digest": "a2dc6cb9ddcf0ddbfcc7fe15117b482cdef19de2c634b60479ade1467dbcfc99",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "c5b86ec97cbd722232ea27f29695cb0daedab22899f635e0e7b9eb59eb43773f",
+      "expected": {
+        "pairs": 40000,
+        "digest": "e817cdc4b88412e0130d02acdfac056e1e5cf1d13708696b373bf3b4559c7073",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "d3bd13c79baa8b5ff87c0c74df882d7ec832994a889cd2137c326e1237e40e36",
+      "expected": {
+        "pairs": 40000,
+        "digest": "92c3157374d9f4eb23d5ae60869c0dcb59a4aa86345dfec93004d4d28219e2ac",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "e2771a911162dc8f925f70892fc14553abb00de5679745b133ea65f003e04264",
+      "expected": {
+        "pairs": 40000,
+        "digest": "114863456c95e39dcd6e64116529f75ca4936803c1ab8d9c938fc02b54e01524",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "01bcd8ae0ac35d6ff2e3ce6dc33e802cf49b0806289ae167a519f8229e9187b3",
+      "expected": {
+        "pairs": 40000,
+        "digest": "1bfea7950943dc8f3ebc158e4fe7eeccb1a6defbca394fdea56ebe540fdae648",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    },
+    {
+      "input": "036ace82ce2c8fb46d1e1c040bb80ab2f75da15053c4239c6dbf0453164a40b0",
+      "expected": {
+        "pairs": 40000,
+        "digest": "ee07e93377468edbfc135231201a9900dfab89c806289724ed35b1b615422074",
+        "over": 0,
+        "rejected": 0,
+        "differences": 0,
+        "first": null
+      }
+    }
+  ],
+  "rounding": {
+    "pairs": 512,
+    "digest": "4a25b5ea1f2105780192ccc3a3b6cbaf39897d020efb344eb466b6bb4cddf083",
+    "over": 0,
+    "rejected": 32,
+    "differences": 120,
+    "first": [
+      "crust",
+      0,
+      1,
+      2
+    ]
+  },
+  "node_litesvm": "1.6.4",
+  "rust_litesvm": "0.18.4",
+  "rounds": [
+    {
+      "round": 1,
+      "pairs": 1000000,
+      "engine": "js",
+      "replay_s": 536.20524506,
+      "wall_s": 586.7184973130001,
+      "peak_rss_mib": 918.81640625,
+      "cpu_s": 621.68,
+      "pairs_per_s": 1864.957512469134
+    },
+    {
+      "round": 1,
+      "pairs": 1000000,
+      "engine": "template",
+      "replay_s": 311.896289747,
+      "wall_s": 364.596745986,
+      "peak_rss_mib": 916.375,
+      "cpu_s": 388.98,
+      "pairs_per_s": 3206.1939589315634
+    },
+    {
+      "round": 1,
+      "pairs": 1000000,
+      "engine": "rust",
+      "replay_s": 35.860394862,
+      "wall_s": 36.13040108199971,
+      "peak_rss_mib": 74.6015625,
+      "cpu_s": 35.54,
+      "pairs_per_s": 27885.917147545548
+    }
+  ],
+  "summaries": [
+    {
+      "engine": "js",
+      "pairs": 1000000,
+      "median_s": 536.20524506,
+      "median_wall_s": 586.7184973130001,
+      "max_rss_mib": 918.81640625
+    },
+    {
+      "engine": "template",
+      "pairs": 1000000,
+      "median_s": 311.896289747,
+      "median_wall_s": 364.596745986,
+      "max_rss_mib": 916.375
+    },
+    {
+      "engine": "rust",
+      "pairs": 1000000,
+      "median_s": 35.860394862,
+      "median_wall_s": 36.13040108199971,
+      "max_rss_mib": 74.6015625
+    }
+  ]
+}

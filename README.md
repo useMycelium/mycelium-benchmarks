@@ -1,5 +1,11 @@
 # Mycelium Benchmarks
 
+## Four-language SolanaBench and EngineBench
+
+[See the replay results, raw workload statistics and reproduction commands](benchmarks/enginebench/README.md).
+
+Crust, Rootbit, Rust and Rattlec ran on the same 48 workloads. Among these builds, Crust used the fewest mean CU on 47 workloads. Rootbit won the remaining workload and had the smallest mean ELF size. A separate replay benchmark compares host-side JavaScript, transaction templates and native Rust.
+
 ## SolanaBench · v0.1.0
 
 How many Solana compute units does each implementation consume on the same inputs?
